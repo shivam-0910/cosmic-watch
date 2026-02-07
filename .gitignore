@@ -1,0 +1,32 @@
+# Build artifacts
+node_modules/
+.next/
+dist/
+build/
+.turbo/
+
+# Environment
+.env
+.env*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+*.log
+
+# User data storage
+/data
+
+# Docker
+.dockerignore
+Dockerfile
